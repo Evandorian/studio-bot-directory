@@ -31,6 +31,8 @@ Each role file includes what the role owns, its inputs, the connectors it needs,
 3. A weekly SEO brief, on Monday
 4. A Tuesday social draft
 
+Companion workflow files, with step logic and example output, live in [grok-bot-workflows](https://github.com/Evandorian/grok-bot-workflows).
+
 ## Build log
 
 [BUILD_LOG.md](BUILD_LOG.md) is the public record of what shipped. The first entry is December 6, 2026, when this repo went live.
@@ -48,4 +50,4 @@ This is not a dump of private prompts, client names, or inbox access. It is a di
 
 ## License
 
-Use it, fork it, and change it. Credit is appreciated, not required.
+MIT. See [LICENSE](LICENSE).
